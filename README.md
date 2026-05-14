@@ -17,15 +17,6 @@ My strongest area is the intersection of **robotics**, **computer vision**, **SL
 
 I am a **software developer with 4+ years of engineering experience** in robotics, autopilot systems, drones, computer vision, and AI infrastructure. I enjoy building systems that connect low-level hardware, perception algorithms, backend services, and user-facing interfaces into one working product.
 
-My recent work includes:
-
-- Developing **YOLO-based detectors** and drivers for industrial cameras such as Lucid and Hikrobot.
-- Building a **microservice voice assistant architecture** with VAD, Wake Word, Whisper, Piper, Docker Compose, and local LLM components.
-- Integrating **Ollama** with vector search using **pgvector**.
-- Creating **video analytics interfaces** with **Vue + FastAPI**.
-- Developing robotics/autopilot software for localization, navigation, trajectory planning, and sensor fusion with **IMU, GNSS, and LiDAR**.
-- Working with drones, MAVROS, ArduPilot/PX4, Stereo SLAM, ArUco/AprilTag precision landing, Gazebo simulation, and ROS/ROS2.
-
 ---
 
 ## 🧠 Core strengths
