@@ -6,7 +6,7 @@
 I build software for robots, drones, industrial cameras, and AI-powered automation systems.  
 My strongest area is the intersection of **robotics**, **computer vision**, **SLAM/localization**, **Docker-based AI services**, and **production-ready engineering**.
 
-[![GitHub](https://img.shields.io/badge/GitHub-TPODAvia-181717?style=for-the-badge&logo=github)](https://github.com/TPODAvia)
+[![GitHub](https://img.shields.io/badge/GitHub-TPODAvia-181717?style=for-the-badge&logo=github)](https://tpodavia.github.io/TPODAvia/)
 [![Email](https://img.shields.io/badge/Email-vmd000200000088%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vmd000200000088@gmail.com)
 
 </div>
